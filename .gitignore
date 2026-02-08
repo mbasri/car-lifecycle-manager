@@ -1,0 +1,17 @@
+# MacOS files
+.DS_Store
+
+# dotenv environment variables file
+.env
+.env.local
+
+# Editor files and directories
+.vscode/
+*.swp
+*.swo
+
+# Log files
+*.log
+
+# Ignore the binary built by the go build command by default
+car-lifecycle-manager
